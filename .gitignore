@@ -1,0 +1,16 @@
+# Dataset is private (university-provided) - never commit it
+data/*
+!data/README.md
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

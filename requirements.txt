@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+xgboost>=2.0
+openpyxl>=3.1
+matplotlib>=3.8
+seaborn>=0.13
+wordcloud>=1.9
+jupyter
+pytest
